@@ -4,10 +4,10 @@
 
 Name:		cmark-gfm
 Version:	0.29.0.gfm.13
-Release:	1
+Release:	2
 Source0:	https://github.com/github/cmark-gfm/archive/%{version}/%{version}.tar.gz
 Summary:	Github's version of the C reference implementation of CommonMark
-URL:		https://github.com/cmark-gfm/cmark-gfm
+URL:		https://github.com/github/cmark-gfm
 License:	MIT
 Group:		Development/Tools
 BuildRequires:	cmake
